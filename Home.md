@@ -33,5 +33,5 @@ Conceitos aplicados:
 * Junções
 * Orientação a objetos
 
-### Conclusão
+## Conclusão
 Assim acaba o jogo. O projeto não precisa contar a história do filme todo, apenas uma parte do enredo, e escolhemos essas duas cenas para fazer isso, justamente por serem cenas muito convenientes para fazer uma parte jogável e interagível.
