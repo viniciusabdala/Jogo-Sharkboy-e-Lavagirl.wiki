@@ -33,5 +33,12 @@ Conceitos aplicados:
 * Junções
 * Orientação a objetos
 
+## Esboço das cenas
+### Cena 1
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/404395f2-e116-4345-a70d-241409885af7" />
+
+### Cena 2
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/077f27cf-cd01-46ac-a76a-c3652172ad33" />
+
 ## Conclusão
 Assim acaba o jogo. O projeto não precisa contar a história do filme todo, apenas uma parte do enredo, e escolhemos essas duas cenas para fazer isso, justamente por serem cenas muito convenientes para fazer uma parte jogável e interagível.
